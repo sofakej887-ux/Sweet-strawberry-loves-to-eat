@@ -1,0 +1,44 @@
+body {
+    background-color: #FFCBDB;
+    font-family: Striplex, striplex;
+    color: #333;
+    margin: 0;
+    padding: 0 20px;
+}
+header, footer {
+    background-color: #FADADD;
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background-color: #FCB4D5;
+    padding: 20px;
+    text-align: center;
+}
+nav a {
+    margin: 0 10px;
+    color: #006064;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+section {
+    margin-top: 20px;
+}
+article {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 5px #ccc;
+}
+img {
+    border-radius: 10px;
+}
+form input, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}

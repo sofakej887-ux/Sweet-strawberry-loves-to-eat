@@ -1,0 +1,17 @@
+ body {
+            font-family: cursive, cursive;
+            background-color: #FFCBDB;
+            margin: 30px;
+        }
+        h1, h2 {
+            color: #EB5284;
+        }
+        img, video {
+            border-radius: 10px;
+        }
+        .block {
+            padding: 10px;
+            background-color: pink;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
